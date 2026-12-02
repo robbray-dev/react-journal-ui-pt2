@@ -3,8 +3,9 @@ import './JournalPage.css'
 
 function JournalPage() {
     return (
-        <div>
+        <div id="journal-page-body">
             <h1>Journal Page</h1>
+            <EntryDisplay/>
         </div>
     );
 }
