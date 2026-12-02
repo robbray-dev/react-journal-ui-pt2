@@ -1,6 +1,7 @@
+import './EntryDisplay.css'
 function EntryDisplay() {
     return (
-        <div>
+        <div id="entry-box">
             <h2>
                 Entries
             </h2>
