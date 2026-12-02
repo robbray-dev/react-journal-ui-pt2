@@ -1,3 +1,8 @@
 h1 {
     color: black;
 }
+
+#journal-page-body{
+    display: flex;
+    border: 1px solid black;
+}
