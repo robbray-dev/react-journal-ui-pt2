@@ -1,6 +1,5 @@
 import './App.css'
-import EntryDisplay from './components/EntryDisplay'
-import JournalPage from './pages/journal-page/journal-page'
+import JournalPage from './pages/journal-page/JournalPage'
 
 
 function App() {

@@ -1,4 +1,5 @@
-import './journal-page.css'
+import EntryDisplay from '../../components/EntryDisplay';
+import './JournalPage.css'
 
 function JournalPage() {
     return (
