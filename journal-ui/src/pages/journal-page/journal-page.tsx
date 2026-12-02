@@ -1,3 +1,5 @@
+import './journal-page.css'
+
 function JournalPage() {
     return (
         <div>
