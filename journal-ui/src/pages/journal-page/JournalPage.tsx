@@ -1,4 +1,4 @@
-import Calendar from '../../components/Calendar';
+import Calendar from '../../components/CalendarSection';
 import EntryDisplay from '../../components/EntryDisplay';
 import './JournalPage.css'
 
