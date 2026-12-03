@@ -1,3 +1,5 @@
 #entry-box{
+    height: 30%;
+    width: 40%;
     border: 1px solid black;
 }
