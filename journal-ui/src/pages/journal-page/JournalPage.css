@@ -4,5 +4,8 @@ h1 {
 
 #journal-page-body{
     display: flex;
+    height: 100%;
+    width: 100%;
+    justify-content: space-around;
     border: 1px solid black;
 }
