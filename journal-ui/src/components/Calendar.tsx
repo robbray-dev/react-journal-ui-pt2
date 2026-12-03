@@ -3,7 +3,7 @@ import './Calendar.css'
 function Calendar() {
 
     return (
-        <div id="h">
+        <div id="calendar-div">
             <h2>
                 Calendar
             </h2>
