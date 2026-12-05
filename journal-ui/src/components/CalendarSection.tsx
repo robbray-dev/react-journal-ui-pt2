@@ -18,6 +18,7 @@ function CalendarSection() {
             <h2>
                 Calendar
             </h2>
+            {/* I need to figure out how this onChange={onChange} works. What exactly am I assinging here*/}
             <Calendar onChange={onChange} value={value} />
             <h3> Date is { value?.toString() }</h3>
             { /*
