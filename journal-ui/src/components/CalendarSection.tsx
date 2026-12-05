@@ -6,8 +6,12 @@ type ValuePiece = Date | null;
 
 type Value = ValuePiece | [ValuePiece, ValuePiece];
 
+function counting(s: number) {
+    s = s + 1;
+}
 
 function CalendarSection() {
+    const s: number = 2;
     const [value, onChange] = useState<Value>(new Date());
     return (
         <div id="calendar-div">
