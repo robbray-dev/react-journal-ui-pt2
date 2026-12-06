@@ -10,7 +10,7 @@ function counting(s: number) {
     s = s + 1;
 }
 
-function test(value: Value, event: React.MouseEvent<HTMLButtonElement>) {
+function test(value: Value) {
 
     console.log(value?.toString);
 }
