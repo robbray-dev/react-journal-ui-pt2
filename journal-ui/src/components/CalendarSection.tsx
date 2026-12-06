@@ -26,7 +26,7 @@ function CalendarSection() {
                 Calendar
             </h2>
             {/* I need to figure out how this onChange={onChange} works. What exactly am I assinging here*/}
-            <Calendar onChange={test} value={value} />
+            <Calendar onChange={onChange} value={value} />
             <h3> Date is { value?.toString() }</h3>
             { /*
             i need to get the selected date and persist that data
