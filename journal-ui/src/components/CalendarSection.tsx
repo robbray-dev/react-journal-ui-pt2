@@ -6,18 +6,9 @@ type ValuePiece = Date | null;
 
 type Value = ValuePiece | [ValuePiece, ValuePiece];
 
-function counting(s: number) {
-    s = s + 1;
-}
 
-function test(value: Value) {
-
-    console.log(value?.toString);
-}
 
 function CalendarSection() {
-    const s: number = 2;
-    const date1 = new Date("December 17, 1995 03:24:00");
     
     const [value, onChange] = useState<Value>(new Date());
     return (
