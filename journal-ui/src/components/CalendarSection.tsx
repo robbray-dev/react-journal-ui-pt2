@@ -10,14 +10,14 @@ type Value = ValuePiece | [ValuePiece, ValuePiece];
 
 function CalendarSection() {
     
-    const [value, onChange] = useState<Value>(new Date());
+    const [value, test] = useState<Value>(new Date());
     return (
         <div id="calendar-div">
             <h2>
                 Calendar
             </h2>
             {/* I need to figure out how this onChange={onChange} works. What exactly am I assinging here*/}
-            <Calendar onChange={onChange} value={value} />
+            <Calendar onChange={test} value={value} />
             <h3> Date is { value?.toString() }</h3>
             { /*
             i need to get the selected date and persist that data
