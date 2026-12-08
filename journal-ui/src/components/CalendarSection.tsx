@@ -9,7 +9,8 @@ type Value = ValuePiece | [ValuePiece, ValuePiece];
 
 
 function CalendarSection() {
-    
+    // it may be that the onChange prop carries the functionality and not test,
+    //  test is passed to the onChange prop/function to update the state variable, value.
     const [value, test] = useState<Value>(new Date());
     return (
         <div id="calendar-div">
