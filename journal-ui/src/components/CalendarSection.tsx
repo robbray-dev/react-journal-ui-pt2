@@ -6,7 +6,11 @@ type ValuePiece = Date | null;
 
 type Value = ValuePiece | [ValuePiece, ValuePiece];
 
+export type exProps = {
+    dDay: Date;
 
+    dNumber: number;
+}
 
 function CalendarSection() {
     // it may be that the onChange prop carries the functionality and not test,
@@ -14,6 +18,13 @@ function CalendarSection() {
     
     // knowing everything is what abstraction solves. Love abstraction(sometimes)
     const [value, test] = useState<Value>(new Date());
+    
+    // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
+    const exObject: exProps = {
+        dDay: dDayProps,
+        dNumber: dNumberProps
+    };
+
     return (
         <div id="calendar-div">
             <h2>
