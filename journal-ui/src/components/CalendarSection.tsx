@@ -1,6 +1,6 @@
 import './CalendarSection.css'
 import Calendar from 'react-calendar';
-import React, { forwardRef, useState } from 'react';
+import { useState } from 'react';
 
 type ValuePiece = Date | null;
 
@@ -26,7 +26,7 @@ function CalendarSection() {
         dNumber: dNumberProps
     };
     */
-    
+    /*
     const exObject: React.ForwardRefExoticComponent<exProps & React.RefAttributes<unknown>> =
         forwardRef(function exObject(props, ref) {
             const {
@@ -35,7 +35,7 @@ function CalendarSection() {
           } = props
         });
         
-       
+      */ 
     
     /*
     
