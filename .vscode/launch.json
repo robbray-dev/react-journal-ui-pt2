@@ -9,8 +9,7 @@
             "request": "launch",
             "name": "Launch Chrome against localhost",
             "url": "http://localhost:5173",
-            "webRoot": "${workspaceFolder}/journal-ui",
-            "trace": true
+            "webRoot": "${workspaceFolder}/journal-ui"
         }
     ]
 }
