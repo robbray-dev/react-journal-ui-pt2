@@ -20,10 +20,87 @@ function CalendarSection() {
     const [value, test] = useState<Value>(new Date());
     
     // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
+  /*
     const exObject: exProps = {
         dDay: dDayProps,
         dNumber: dNumberProps
     };
+    */
+    
+    const exObject: React.ForwardRefExoticComponent<exProps & React.RefAttributes<unknown>> =
+        forwardRef(function exObject(props, ref)) {
+            const {
+                dDay: dDayProps,
+                dNumber: dNumberProps,
+            } = props;
+          });
+        
+       
+    
+    /*
+    
+const Calendar: React.ForwardRefExoticComponent<CalendarProps & React.RefAttributes<unknown>> =
+  forwardRef(function Calendar(props, ref) {
+    const {
+      activeStartDate: activeStartDateProps,
+      allowPartialRange,
+      calendarType,
+      className,
+      'data-testid': dataTestId,
+      defaultActiveStartDate,
+      defaultValue,
+      defaultView,
+      formatDay,
+      formatLongDate,
+      formatMonth,
+      formatMonthYear,
+      formatShortWeekday,
+      formatWeekday,
+      formatYear,
+      goToRangeStartOnSelect = true,
+      inputRef,
+      locale,
+      maxDate = defaultMaxDate,
+      maxDetail = 'month',
+      minDate = defaultMinDate,
+      minDetail = 'century',
+      navigationAriaLabel,
+      navigationAriaLive,
+      navigationLabel,
+      next2AriaLabel,
+      next2Label,
+      nextAriaLabel,
+      nextLabel,
+      onActiveStartDateChange,
+      onChange: onChangeProps,
+      onClickDay,
+      onClickDecade,
+      onClickMonth,
+      onClickWeekNumber,
+      onClickYear,
+      onDrillDown,
+      onDrillUp,
+      onViewChange,
+      prev2AriaLabel,
+      prev2Label,
+      prevAriaLabel,
+      prevLabel,
+      returnValue = 'start',
+      selectRange,
+      showDoubleView,
+      showFixedNumberOfWeeks,
+      showNavigation = true,
+      showNeighboringCentury,
+      showNeighboringDecade,
+      showNeighboringMonth = true,
+      showWeekNumbers,
+      tileClassName,
+      tileContent,
+      tileDisabled,
+      value: valueProps,
+      view: viewProps,
+    } = props;
+    */
 
     return (
         <div id="calendar-div">
