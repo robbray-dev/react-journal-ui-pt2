@@ -12,6 +12,8 @@ export type exProps = {
     dNumber: number;
 }
 
+// TODO: figure out the property and : mess in the typescript playground. figure out why this would be useful and confirm whats going on
+
 function CalendarSection() {
     // it may be that the onChange prop carries the functionality and not test,
     //  test is passed to the onChange prop/function to update the state variable, value.
