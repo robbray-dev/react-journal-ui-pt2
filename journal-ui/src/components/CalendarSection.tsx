@@ -110,6 +110,7 @@ const Calendar: React.ForwardRefExoticComponent<CalendarProps & React.RefAttribu
                 Calendar
             </h2>
             {/* I need to figure out how this onChange={onChange} works. What exactly am I assinging here*/}
+            {/*I need to figure out a way to track the code below all the way through the actual node module*/}
             <Calendar onChange={test} value={value} />
             <h3> Date is { value?.toString() }</h3>
             { /*
