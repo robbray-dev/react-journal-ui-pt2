@@ -24,9 +24,8 @@ function CalendarSection() {
     console.log('type test');
     console.log(typeof test);
     console.log('instance of test');
-
     // want to see if the test is of type react mouse event.
-    console.log(test instanceof React.MouseEvent<HTMLInputElement> );
+    console.debug(test);
     // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
  
 // I need to
