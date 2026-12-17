@@ -19,7 +19,7 @@ function CalendarSection() {
     //  test is passed to the onChange prop/function to update the state variable, value.
     
     // knowing everything is what abstraction solves. Love abstraction(sometimes)
-    const [value, test] = useState<Value>(new Date());
+    const [value, onChange] = useState<Value>(new Date());
     
     // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
 // I need to
@@ -36,7 +36,7 @@ function CalendarSection() {
 
             { /* 1. need to figure out how test is assoicated with onChange.
              I need to see how the onChange is working with values*/}
-            <Calendar onChange={test} value={value} />
+            <Calendar onChange={onChange} value={value} />
             <h3> Date is {value?.toString()}</h3>
             
             { /*
