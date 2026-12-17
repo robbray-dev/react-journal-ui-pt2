@@ -1,6 +1,6 @@
 import './CalendarSection.css'
 import Calendar from 'react-calendar';
-import { useState } from 'react';
+import React, { useState } from 'react';
 
 type ValuePiece = Date | null;
 
@@ -26,8 +26,12 @@ function CalendarSection() {
     console.log('instance of test');
     // want to see if the test is of type react mouse event.
     console.debug(test);
+
+    function s(val: Value, event: React.MouseEvent<HTMLButtonElement>) {
+        console.log(val);
+        console.log(event);
+    }
     // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
- 
 // I need to
 // 1. print stuff in the node modules
 // 2. look into the caller within the node module. 
@@ -39,8 +43,12 @@ function CalendarSection() {
             </h2>
             {/* I need to figure out how this onChange={onChange} works. What exactly am I assinging here*/}
             {/*I need to figure out a way to track the code below all the way through the actual node module*/}
-            <Calendar onChange={test} value={value} />
-            <h3> Date is { value?.toString() }</h3>
+
+            { /* 1. need to figure out how test is assoicated with onChange.
+             I need to see how the onChange is working with values*/}
+            <Calendar onChange={s} value={value} />
+            <h3> Date is {value?.toString()}</h3>
+            
             { /*
             i need to get the selected date and persist that data
             into the selected date field in the entry display component.
