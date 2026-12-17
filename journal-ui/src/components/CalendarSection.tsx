@@ -26,11 +26,7 @@ function CalendarSection() {
     console.log('instance of test');
     // want to see if the test is of type react mouse event.
     console.debug(test);
-
-    function s(val: Value, event: React.MouseEvent<HTMLButtonElement>) {
-        console.log(val);
-        console.log(event);
-    }
+   
     // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
 // I need to
 // 1. print stuff in the node modules
@@ -46,7 +42,7 @@ function CalendarSection() {
 
             { /* 1. need to figure out how test is assoicated with onChange.
              I need to see how the onChange is working with values*/}
-            <Calendar onChange={s} value={value} />
+            <Calendar onChange={test} value={value} />
             <h3> Date is {value?.toString()}</h3>
             
             { /*
