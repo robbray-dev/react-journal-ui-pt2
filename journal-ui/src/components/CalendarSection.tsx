@@ -6,15 +6,15 @@ type ValuePiece = Date | null;
 
 type Value = ValuePiece | [ValuePiece, ValuePiece];
 
-export type exProps = {
-    dDay: Date;
 
-    dNumber: number;
+
+export type CalendarSectionProps = {
+    parentCallback: ((value: Value) => void);
 }
 
 // TODO: figure out the property and : mess in the typescript playground. figure out why this would be useful and confirm whats going on
 
-function CalendarSection() {
+function CalendarSection({ CalendarSectionProps.parentCallback }) {
     // it may be that the onChange prop carries the functionality and not test,
     //  test is passed to the onChange prop/function to update the state variable, value.
     
