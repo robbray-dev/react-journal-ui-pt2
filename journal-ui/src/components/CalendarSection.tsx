@@ -1,6 +1,6 @@
 import './CalendarSection.css'
 import Calendar from 'react-calendar';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 type ValuePiece = Date | null;
 
@@ -24,6 +24,11 @@ function CalendarSection(props: CalendarSectionProps) {
     
     // knowing everything is what abstraction solves. Love abstraction(sometimes)
     const [value, onChange] = useState<Value>(new Date());
+
+    const { parentCallback } = props;
+    useEffect(() => {
+        parentCallback(value)
+    }, [value])
     
     function handleClick() {
         props.parentCallback(value);
@@ -46,7 +51,18 @@ function CalendarSection(props: CalendarSectionProps) {
             { /* 1. need to figure out how test is assoicated with onChange.
              I need to see how the onChange is working with values*/}
             <Calendar onChange={onChange} value={value} />
-            <h3> Date is {value?.toString()}</h3>
+            
+            { /*
+            1. look for a prop in calendar that occurs after selecting a date.
+            2. look into modifiying the onChange set function implementation to 
+            run a call back that updates the date in entries.
+            3. use some js after the Calendar module, to call a callback to update the 
+            entry display date.
+
+            i need to ask: how can i call a function everytime value updates or changes
+            how can i call a function every time state changes in react
+            */}
+            
             
             { /*
             i need to get the selected date and persist that data
