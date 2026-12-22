@@ -18,8 +18,8 @@ function JournalPage() {
     return (
         <div id="journal-page-body">
             <CalendarSection parentCallback={updateDateCallback} />
-            <EntryDisplay />
-            <span>{ calDate?.toString() }</span>
+            <EntryDisplay calendarSectionDate={calDate} />
+            
         </div>
     );
 }
