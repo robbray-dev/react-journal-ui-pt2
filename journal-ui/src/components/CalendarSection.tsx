@@ -14,13 +14,21 @@ export type CalendarSectionProps = {
 
 // TODO: figure out the property and : mess in the typescript playground. figure out why this would be useful and confirm whats going on
 
-function CalendarSection({ CalendarSectionProps.parentCallback }) {
+function CalendarSection(props: CalendarSectionProps) {
+
+    // whenever onChange runs, run the props callback.
+    // have to bind an event to a html element.
+
     // it may be that the onChange prop carries the functionality and not test,
     //  test is passed to the onChange prop/function to update the state variable, value.
     
     // knowing everything is what abstraction solves. Love abstraction(sometimes)
     const [value, onChange] = useState<Value>(new Date());
     
+    function handleClick() {
+        props.parentCallback(value);
+    }
+     
     // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
 // I need to
 // 1. print stuff in the node modules
@@ -31,6 +39,7 @@ function CalendarSection({ CalendarSectionProps.parentCallback }) {
             <h2>
                 Calendar
             </h2>
+            <button onClick={handleClick}></button>
             {/* I need to figure out how this onChange={onChange} works. What exactly am I assinging here*/}
             {/*I need to figure out a way to track the code below all the way through the actual node module*/}
 
