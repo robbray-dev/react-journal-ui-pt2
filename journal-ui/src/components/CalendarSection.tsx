@@ -30,9 +30,7 @@ function CalendarSection(props: CalendarSectionProps) {
         parentCallback(value)
     }, [value])
     
-    function handleClick() {
-        props.parentCallback(value);
-    }
+    
      
     // i want to see how the "onChangeProps" in the calendar node module becomes instantiated.
 // I need to
@@ -44,7 +42,6 @@ function CalendarSection(props: CalendarSectionProps) {
             <h2>
                 Calendar
             </h2>
-            <button onClick={handleClick}></button>
             {/* I need to figure out how this onChange={onChange} works. What exactly am I assinging here*/}
             {/*I need to figure out a way to track the code below all the way through the actual node module*/}
 
