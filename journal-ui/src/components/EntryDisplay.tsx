@@ -1,4 +1,5 @@
 import './EntryDisplay.css'
+import NewEntryModal from './NewEntryModal';
 
 type ValuePiece = Date | null;
 
@@ -29,6 +30,7 @@ function EntryDisplay(datePropFromJournal: calendarDate) {
             2. when click the button, have the pop up appear.
             3. when the close button is pressed, close the modal.
             */}
+            <NewEntryModal/>
         </div>
     );
 
