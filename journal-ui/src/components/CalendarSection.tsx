@@ -59,7 +59,12 @@ function CalendarSection(props: CalendarSectionProps) {
             i need to ask: how can i call a function everytime value updates or changes
             how can i call a function every time state changes in react
             */}
-            
+            { /*
+            what topics revolve around creating a modal
+            what goes into creating open and close buttons in UIs
+            how do open and close panels work
+            how do open and close buttons function in js. BINGO!!
+            */}
             
             { /*
             i need to get the selected date and persist that data
