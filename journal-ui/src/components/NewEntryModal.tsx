@@ -1,4 +1,4 @@
-
+import './NewEntryModal.css'
 type NewEntryModalProps = {
     isOpen: boolean;
     onClose: () => void;
@@ -8,10 +8,17 @@ function NewEntryModal(props: NewEntryModalProps) {
         return null;
     }
 
+    /* the overlay
+    div that covers the entire view port
+    the div has some background color of light grey
+    a z index involved.
+    */
     return (
-        <div id="modal-body">
-            <button onClick={props.onClose} >close</button>
-            <input type="text" placeholder="Title" value={'H1'}  />
+        <div id="overlay">
+            <div id="modal-body">
+                <button onClick={props.onClose} >close</button>
+                <input type="text" placeholder="Title" />
+            </div>
         </div>
     );
 }
