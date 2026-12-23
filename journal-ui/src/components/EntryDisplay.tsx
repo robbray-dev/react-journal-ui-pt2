@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import './EntryDisplay.css'
 import NewEntryModal from './NewEntryModal';
 
@@ -9,7 +10,18 @@ type calendarDate = {
     calendarSectionDate: Value;
 }
 
-function EntryDisplay(datePropFromJournal: calendarDate) {
+
+
+function EntryDisplay(datePropFromJournal: calendarDate ) {
+    const [open, setOpen] = useState(false);
+
+    function handleOpen() {
+        setOpen(true);
+    }
+
+    function handleClose() {
+        setOpen(false);
+    }
     return (
         <div id="entry-box">
             <h2>
@@ -20,7 +32,7 @@ function EntryDisplay(datePropFromJournal: calendarDate) {
                 <span>No entries for this day.</span>
             </div>
             
-            <button>
+            <button onClick={ handleOpen }>
                 Add Entry
             </button>
 
@@ -29,8 +41,15 @@ function EntryDisplay(datePropFromJournal: calendarDate) {
             1. make the pop up component
             2. when click the button, have the pop up appear.
             3. when the close button is pressed, close the modal.
+
+            try having a state for open or closed for the new entry modal in this component
+            then if open is true render new entry modal. - uses state and conditonal rendering
+
+        
+
+
             */}
-            <NewEntryModal/>
+            <NewEntryModal isOpen={ open } onClose={ handleClose }/>
         </div>
     );
 
