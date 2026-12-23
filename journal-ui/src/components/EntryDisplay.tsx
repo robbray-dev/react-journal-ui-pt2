@@ -22,6 +22,13 @@ function EntryDisplay(datePropFromJournal: calendarDate) {
             <button>
                 Add Entry
             </button>
+
+            {/* 
+            pop up modal when clicking on the add entry button.
+            1. make the pop up component
+            2. when click the button, have the pop up appear.
+            3. when the close button is pressed, close the modal.
+            */}
         </div>
     );
 
