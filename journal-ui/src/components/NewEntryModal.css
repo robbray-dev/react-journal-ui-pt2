@@ -27,9 +27,11 @@
 
 #flex-one{
     border: 1px solid black;
-    width: 100%;
+    width: 95%;
     display: flex;
     gap: 8%;
+    margin: 2.5%;
+    box-sizing: border-box;
 }
 
 
@@ -43,9 +45,7 @@ input {
 
 }
 
-.modal-buttons {
-    margin: 2.5%;
-}
+
 .bigger-text-area{
     height: 25%;
 }
