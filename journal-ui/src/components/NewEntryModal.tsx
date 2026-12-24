@@ -16,8 +16,15 @@ function NewEntryModal(props: NewEntryModalProps) {
     return (
         <div id="overlay">
             <div id="modal-body">
-                <button onClick={props.onClose} >close</button>
-                <input type="text" placeholder="Title" />
+                <h3>New Entry</h3>
+                <input type="text" placeholder='Title' />
+                <input type="text" placeholder='What did you do?' />
+                <input type="text" placeholder='What did you learn?' />
+                <div id="flex-one">
+                    <button>Cancel</button>
+                    <button>Save</button>
+                </div>
+                
             </div>
         </div>
     );
