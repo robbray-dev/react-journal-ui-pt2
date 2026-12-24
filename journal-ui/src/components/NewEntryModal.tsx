@@ -17,12 +17,12 @@ function NewEntryModal(props: NewEntryModalProps) {
         <div id="overlay">
             <div id="modal-body">
                 <h3>New Entry</h3>
-                <input type="text" placeholder='Title' />
-                <input type="text" placeholder='What did you do?' />
-                <input type="text" placeholder='What did you learn?' />
+                <input className="title-area" type="text" placeholder='Title' />
+                <input className="bigger-text-area" type="text" placeholder='What did you do?' />
+                <input className="bigger-text-area" type="text" placeholder='What did you learn?' />
                 <div id="flex-one">
-                    <button>Cancel</button>
-                    <button>Save</button>
+                    <button className="modal-buttons">Cancel</button>
+                    <button className="modal-buttons">Save</button>
                 </div>
                 
             </div>

@@ -24,3 +24,32 @@
     align-items: flex-start;
     
 }
+
+#flex-one{
+    border: 1px solid black;
+    width: 100%;
+    display: flex;
+    gap: 8%;
+}
+
+
+h3{
+    margin: 2.5%;
+}
+input {
+    box-sizing: border-box;
+    margin: 2.5%;
+    width: 95%;
+
+}
+
+.modal-buttons {
+    margin: 2.5%;
+}
+.bigger-text-area{
+    height: 25%;
+}
+
+.title-area{
+    height: 7.5%;
+}
