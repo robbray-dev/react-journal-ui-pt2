@@ -10,3 +10,7 @@ h1 {
     border: 1px solid black;
     align-items: flex-start;
 }
+
+#menuIcon{
+    z-index: 1;
+}
