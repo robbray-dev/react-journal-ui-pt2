@@ -21,7 +21,7 @@ function NewEntryModal(props: NewEntryModalProps) {
                 <input className="bigger-text-area" type="text" placeholder='What did you do?' />
                 <input className="bigger-text-area" type="text" placeholder='What did you learn?' />
                 <div id="flex-one">
-                    <button className="modal-buttons">Cancel</button>
+                    <button className="modal-buttons" onClick={props.onClose}>Cancel</button>
                     <button className="modal-buttons">Save</button>
                 </div>
                 
