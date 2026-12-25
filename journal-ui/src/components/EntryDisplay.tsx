@@ -11,9 +11,17 @@ type calendarDate = {
 }
 
 
+function parseDate(dateString: string | undefined) {
+    if (dateString) {
+      
+        const d = new Date(dateString);
 
+        const dataFormated = d.toDateString();
+        return dataFormated;
+    }
+}
 function EntryDisplay(datePropFromJournal: calendarDate ) {
-    const [open, setOpen] = useState(false);
+    const [open, setOpen] = useState(false);    
 
     function handleOpen() {
         setOpen(true);
@@ -27,7 +35,10 @@ function EntryDisplay(datePropFromJournal: calendarDate ) {
             <h2>
                 Entries
             </h2>
-            <p>Selected Date: { datePropFromJournal.calendarSectionDate?.toString() }</p>
+            <p>Selected Date: {parseDate(datePropFromJournal.calendarSectionDate?.toString())}</p>
+            <span>
+               Hello
+            </span>
             <div>
                 <span>No entries for this day.</span>
             </div>
@@ -37,13 +48,11 @@ function EntryDisplay(datePropFromJournal: calendarDate ) {
             </button>
 
             {/* 
-            pop up modal when clicking on the add entry button.
-            1. make the pop up component
-            2. when click the button, have the pop up appear.
-            3. when the close button is pressed, close the modal.
-
-            try having a state for open or closed for the new entry modal in this component
-            then if open is true render new entry modal. - uses state and conditonal rendering
+           I need to figure out how to parse the date and only display the Day Month Year.
+           1. use a built in method out the box.
+           2. figure make my own.
+                i. striping the date string at every space. 
+                and at the last index before time appears use that string.
 
         
 
