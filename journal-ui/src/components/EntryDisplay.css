@@ -1,4 +1,7 @@
 #entry-box{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
     height: 30%;
     width: 40%;
     border: 1px solid black;
