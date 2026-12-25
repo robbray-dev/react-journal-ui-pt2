@@ -44,7 +44,12 @@ input {
     width: 95%;
 
 }
-
+textarea{
+    box-sizing: border-box;
+    width: 95%;
+    margin: 2.5%;
+    resize: none;
+}
 
 .bigger-text-area{
     height: 25%;

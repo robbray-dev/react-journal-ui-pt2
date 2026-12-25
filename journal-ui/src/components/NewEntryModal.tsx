@@ -18,8 +18,8 @@ function NewEntryModal(props: NewEntryModalProps) {
             <div id="modal-body">
                 <h3>New Entry</h3>
                 <input className="title-area" type="text" placeholder='Title' />
-                <input className="bigger-text-area" type="text" placeholder='What did you do?' />
-                <input className="bigger-text-area" type="text" placeholder='What did you learn?' />
+                <textarea className="bigger-text-area" placeholder='What did you do?' />
+                <textarea className="bigger-text-area" placeholder='What did you learn?' />
                 <div id="flex-one">
                     <button className="modal-buttons" onClick={props.onClose}>Cancel</button>
                     <button className="modal-buttons">Save</button>
