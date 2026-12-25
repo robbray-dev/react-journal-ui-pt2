@@ -36,9 +36,6 @@ function EntryDisplay(datePropFromJournal: calendarDate ) {
                 Entries
             </h2>
             <p>Selected Date: {parseDate(datePropFromJournal.calendarSectionDate?.toString())}</p>
-            <span>
-               Hello
-            </span>
             <div>
                 <span>No entries for this day.</span>
             </div>
