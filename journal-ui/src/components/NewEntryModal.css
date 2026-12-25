@@ -26,7 +26,6 @@
 }
 
 #flex-one{
-    border: 1px solid black;
     width: 95%;
     display: flex;
     gap: 8%;
