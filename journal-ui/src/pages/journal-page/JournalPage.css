@@ -8,4 +8,5 @@ h1 {
     width: 100%;
     justify-content: space-around;
     border: 1px solid black;
+    align-items: flex-start;
 }
