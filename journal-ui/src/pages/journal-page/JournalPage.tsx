@@ -38,7 +38,7 @@ function JournalPage() {
             <CalendarSection parentCallback={updateDateCallback} />
             <EntryDisplay calendarSectionDate={calDate} />
             <SideMenu isOpen={ open }/>
-            </div>
+        </div>
         </>
     );
 }
