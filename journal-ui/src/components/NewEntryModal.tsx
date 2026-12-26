@@ -16,7 +16,7 @@ function NewEntryModal(props: NewEntryModalProps) {
     return (
         <div id="overlay">
             <div id="modal-body">
-                <h3>New Entry</h3>
+                <h3 className='newEntryH3'>New Entry</h3>
                 <input className="title-area" type="text" placeholder='Title' />
                 <textarea className="bigger-text-area" placeholder='What did you do?' />
                 <textarea className="bigger-text-area" placeholder='What did you learn?' />
