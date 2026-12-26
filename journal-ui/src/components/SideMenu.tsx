@@ -1,3 +1,4 @@
+import { NavLink } from 'react-router-dom';
 import './SideMenu.css'
 
 type propsForSideMenu = {
@@ -22,8 +23,8 @@ function SideMenu( props: propsForSideMenu) {
             }
             <div id="sidebar">
                 <div id="inner-flex-for-sidebar">
-                    <h3 className='side-menu'>Journal</h3>
-                    <h3 className='side-menu'>Entries</h3>
+                    <NavLink to="/journal" className="side-menu">Journal</NavLink>
+                    <NavLink to="/entries" className="side-menu">Entries</NavLink>
                 </div>
             </div>
             
