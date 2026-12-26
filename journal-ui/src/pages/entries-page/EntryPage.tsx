@@ -1,5 +1,6 @@
 import { useState } from "react";
 import SideMenu from "../../components/SideMenu";
+import './EntryPage.css';
 
 function EntryPage() {
 
@@ -19,6 +20,14 @@ function EntryPage() {
                 <div id="menu-flex">
                     <button id="menuIcon" onClick={handleClick}> M </button>
                 </div>        
+            </div>
+            <div id="entry-page-body">
+                <h3 className="entrypage-h3"> Entries</h3>
+                <div id="group-buttons">
+                    <button id="today">Today</button>
+                    <button id="weekly">Weekly</button>
+                    <button id="range">Range</button>
+                </div>
             </div>
             <SideMenu isOpen={ open }/>
         </>
