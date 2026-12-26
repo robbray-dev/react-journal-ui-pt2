@@ -21,9 +21,8 @@ function SideMenu( props: propsForSideMenu) {
             */
             }
             <div id="sidebar">
-                
-                <h3>Journal</h3>
-                <h3>Entries</h3>
+                <h3 className='side-menu'>Journal</h3>
+                <h3 className='side-menu'>Entries</h3>
             </div>
             
         </div>

@@ -19,3 +19,42 @@
     width: 20%;
     background-color: white;
 }
+
+
+#inner-flex-for-sidebar{
+    border: 1px solid black;
+    width: 100%;
+    height: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+/*
+having a button on a page, but placing it on a side bar div when clicking it.
+
+changing the location of an element on a page upon an event
+
+transforming the positioning of an element upon an event.
+
+having two locations for an icon on a page, one for non pressed and the other for a pressed.
+
+changing the location of an element when clicked.
+
+
+align items among a div that opens and closes, but one of the items persists when the div closes.
+
+align the icon in the div, then use the position of the icon to keep it there.
+ My only concern is the hardcoded positioning in a responsive layout.
+    i. the fix might be to just use calc or something?
+
+
+    place the items in the side bar in a responsive way.
+    get the positioning of the button in a programmatic way
+    place the icon there on the journal display.
+*/
+
+.side-menu{
+    margin: 0;
+}
