@@ -6,14 +6,13 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 function App() {
 
   return (
-    <>
       <BrowserRouter>
         <Routes>
+          <Route path="/" element={ <JournalPage/>} />
           <Route path="/journal" element={<JournalPage />} />
           <Route path="/entries" element={<EntryPage />} />
         </Routes>
       </BrowserRouter>
-    </>
   )
 }
 
