@@ -22,8 +22,10 @@
 
 
 #inner-flex-for-sidebar{
-    border: 1px solid black;
-    width: 100%;
+    position: fixed;
+    top: 5%;
+    border: 1px solid red;
+    width: 20%;
     height: 15%;
     display: flex;
     flex-direction: column;
@@ -53,8 +55,11 @@ align the icon in the div, then use the position of the icon to keep it there.
     place the items in the side bar in a responsive way.
     get the positioning of the button in a programmatic way
     place the icon there on the journal display.
+
+    okay i want a button on the journal page that is also aligned with the side bar menu items, the button should be flexible on the page, 
+    but when pressing the button it should appear in the side bar aswell.
 */
 
 .side-menu{
-    margin: 0;
+    margin-left: 2.5%;
 }

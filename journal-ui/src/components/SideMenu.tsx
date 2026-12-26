@@ -21,8 +21,10 @@ function SideMenu( props: propsForSideMenu) {
             */
             }
             <div id="sidebar">
-                <h3 className='side-menu'>Journal</h3>
-                <h3 className='side-menu'>Entries</h3>
+                <div id="inner-flex-for-sidebar">
+                    <h3 className='side-menu'>Journal</h3>
+                    <h3 className='side-menu'>Entries</h3>
+                </div>
             </div>
             
         </div>
