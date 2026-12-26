@@ -28,12 +28,18 @@ function JournalPage() {
      };
     
     return (
+        <>
+        <div id="menu-placeholder">
+            <div id="menu-flex">
+                <button id="menuIcon" onClick={handleClick}> M </button>
+            </div>        
+        </div>
         <div id="journal-page-body">
-            <button id="menuIcon" onClick={handleClick}> M </button>
             <CalendarSection parentCallback={updateDateCallback} />
             <EntryDisplay calendarSectionDate={calDate} />
             <SideMenu isOpen={ open }/>
-        </div>
+            </div>
+        </>
     );
 }
 
